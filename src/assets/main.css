@@ -1,0 +1,101 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body,
+  #app {
+    min-height: 100%;
+  }
+
+  body {
+    padding-top: 40px;
+    background:
+      radial-gradient(ellipse at top left, rgba(14, 165, 233, 0.22) 0%, transparent 46%),
+      radial-gradient(ellipse at top right, rgba(20, 184, 166, 0.12) 0%, transparent 36%),
+      linear-gradient(180deg, #082f49 0%, #0c4a6e 48%, #042f2e 100%);
+    font-family: 'PingFang SC', 'Microsoft YaHei', 'Segoe UI', system-ui, sans-serif;
+  }
+
+  ::-webkit-scrollbar {
+    width: 8px;
+    height: 8px;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: #0369a1;
+    border-radius: 4px;
+  }
+}
+
+@layer components {
+  .panel {
+    @apply rounded-lg border border-sky-800/60 bg-med-900/55 backdrop-blur-sm;
+  }
+  .panel-header {
+    @apply border-b border-sky-800/60 px-4 py-3 text-sm font-semibold tracking-wide text-slate-100;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-sky-600 px-4 py-2 text-sm font-medium text-white transition hover:bg-sky-500 focus:outline-none focus:ring-2 focus:ring-sky-400/40 disabled:opacity-50;
+  }
+  .btn-ghost {
+    @apply inline-flex items-center justify-center gap-2 rounded-md border border-sky-800 bg-med-800/50 px-3 py-2 text-sm text-slate-200 transition hover:bg-med-700/60;
+  }
+  .btn-gold {
+    @apply inline-flex items-center justify-center gap-2 rounded-md bg-teal-400 px-4 py-2 text-sm font-medium text-med-950 transition hover:bg-teal-300 disabled:opacity-50;
+  }
+  .stat-value {
+    @apply font-mono text-2xl font-semibold tabular-nums text-sky-300;
+  }
+  .label-muted {
+    @apply text-xs uppercase tracking-wider text-slate-500;
+  }
+  .input-dark {
+    @apply mt-1 w-full rounded-md border-sky-900 bg-med-950 text-sm text-slate-100 focus:border-sky-500 focus:ring-sky-500;
+  }
+  .badge-red {
+    @apply rounded bg-rose-500/15 px-1.5 py-0.5 text-[10px] font-medium text-rose-300;
+  }
+  .badge-yellow {
+    @apply rounded bg-amber-500/15 px-1.5 py-0.5 text-[10px] font-medium text-amber-300;
+  }
+  .badge-green {
+    @apply rounded bg-emerald-500/15 px-1.5 py-0.5 text-[10px] font-medium text-emerald-300;
+  }
+  .badge-blue {
+    @apply rounded bg-sky-500/15 px-1.5 py-0.5 text-[10px] font-medium text-sky-200;
+  }
+}
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.marquee-track {
+  animation: marquee 28s linear infinite;
+}
+
+@keyframes scanline {
+  0% {
+    transform: translateY(-100%);
+  }
+  100% {
+    transform: translateY(400%);
+  }
+}
+
+.video-scan::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  height: 28%;
+  background: linear-gradient(to bottom, transparent, rgba(56, 189, 248, 0.18), transparent);
+  animation: scanline 4.8s linear infinite;
+  pointer-events: none;
+}
