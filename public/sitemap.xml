@@ -1,15 +1,72 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset
+  xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+  xmlns:image="http://www.google.com/schemas/sitemap-image/1.1"
+  xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9
+    http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd
+    http://www.google.com/schemas/sitemap-image/1.1
+    http://www.google.com/schemas/sitemap-image/1.1/sitemap-image.xsd">
+
+  <!-- 首页：全景态势控制台（唯一含 image:image） -->
   <url>
     <loc>https://26-yw-conf-bid.softwarelink.net/</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-08-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://26-yw-conf-bid.softwarelink.net/dashboard-preview.png</image:loc>
+      <image:title>义乌市妇幼保健院托育会议系统控制台预览</image:title>
+      <image:caption>义乌市妇幼保健院托育会议系统（330782260529030000008-YWCG2026055GK）全市托育视讯全景态势大屏与多方会议协同控制台预览图</image:caption>
+    </image:image>
   </url>
+
+  <!-- 公开招标公告（免密公示，SEO 核心落地页） -->
   <url>
     <loc>https://26-yw-conf-bid.softwarelink.net/tender</loc>
-    <lastmod>2026-08-17</lastmod>
+    <lastmod>2026-08-21</lastmod>
     <changefreq>weekly</changefreq>
+    <priority>0.9</priority>
+  </url>
+
+  <!-- 身份认证 / 登录入口 -->
+  <url>
+    <loc>https://26-yw-conf-bid.softwarelink.net/login</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+
+  <!-- 会议调度与房间控制台 -->
+  <url>
+    <loc>https://26-yw-conf-bid.softwarelink.net/conference</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>daily</changefreq>
     <priority>0.8</priority>
   </url>
+
+  <!-- 远程示教与录播点播 -->
+  <url>
+    <loc>https://26-yw-conf-bid.softwarelink.net/training</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- 机构督导巡查与整改 -->
+  <url>
+    <loc>https://26-yw-conf-bid.softwarelink.net/supervision</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.75</priority>
+  </url>
+
+  <!-- 系统总控与信创审计 -->
+  <url>
+    <loc>https://26-yw-conf-bid.softwarelink.net/system</loc>
+    <lastmod>2026-08-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.5</priority>
+  </url>
+
 </urlset>
